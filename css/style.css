@@ -1,0 +1,142 @@
+:root {
+    /* BODY */
+    --body-font-family: sans-serif;
+    --body-bgColor: linear-gradient(to right, azure, red);
+
+
+    /* MAIN */
+    --main-width: 500px;
+    --main-height: 400px;
+    --main-margin: 50px auto 0px auto;
+    --main-padding: 30px;
+    --main-text-align: center;
+    --main-bgColor: rgba(255, 255, 255, 0.253);
+    --main-border: 1px solid rgba(10, 123, 255, 0.10);
+    --main-border-radius: 6px;
+    --main-box-shadow: 0 0 8px rgba(0, 123, 255, 0.50);
+    --main-oflow: hidden;
+
+
+    /* INPUT, HOVER & PLACEHOLDER*/
+    --input-width: 300px;
+    --input-height: 30px;
+    --input-padding: 10px;
+    --input-margin-top: 20px;
+    --input-margin-bottom: 30px;
+    --input-border: 1px solid rgba(0, 0, 0, 0.158);
+    --input-border-radius: 6px;
+    --input-outline: none;
+    --input-placeholder-color: rgba(0, 0, 0, 0.336);
+    --input-placeholder-font-size: 15px;
+    --input-hover-outline: 1px solid rgb(0, 123, 255, 0.10);
+    --input-box-shadow-hover: 0 0 8px rgba(0, 123, 255, 0.50);
+
+
+    /* BUTTOM & HOVER */
+    --button-width: 322px;
+    --button-padding: 13px;
+    --button-margin-bottom: 10px;
+    --button-border-radius: 6px;
+    --button-border: none;
+    --button-bg-color: rgba(40, 40, 231, 0.589);
+    --button-color: white;
+    --button-font-size: 16px;
+    --button-hover-bg-color: rgba(40, 40, 231, 0.432);
+    --button-active-cursor: progress;
+
+    /* DIV RESULT */
+    --div-result-text-align: center;
+    --div-result-margin-bottom: 0px;
+
+
+    /* BOTTOM MAIN*/
+    --p-margin-top: 70px; 
+
+}
+
+
+/* BODY */
+body {
+    background: var(--body-bgColor);
+    font-family: var(--body-font-family);
+}
+
+
+/* MAIN */
+main.container {
+    background: var(--main-bgColor);
+    width: var(--main-width);
+    height: var(--main-height);
+    margin: var(--main-margin);
+    border: var(--main-border);
+    border-radius: var(--main-border-radius);
+    padding: var(--main-padding);
+    text-align: var(--main-text-align);
+    overflow: var(--main-oflow);
+    box-shadow: var(--main-box-shadow);
+}
+
+
+/* SECTION class="validateArea" */
+
+
+/* INPUT, HOVER & PLACEHOLDER*/
+input[type="number"] {
+    width: var(--input-width);
+    height: var(--input-height);
+    padding: var(--input-padding);
+    border: var(--input-border);
+    border-radius: var(--input-border-radius);
+    outline: var(--input-outline);
+    margin-top: var(--input-margin-top);
+    margin-bottom: var(--input-margin-bottom);
+}
+
+
+input#anoNascimento:hover {
+    outline: var(--input-hover-outline);
+    box-shadow: var(--input-box-shadow-hover);
+}
+
+
+#anoNascimento::placeholder {
+    font-size: var(--input-placeholder-font-size);
+    color: var(--input-placeholder-color);
+}
+
+
+/* BUTTOM & HOVER */
+button {
+    width: var(--button-width);
+    padding: var(--button-padding);
+    border-radius: var(--button-border-radius);
+    border: var(--button-border);
+    background-color: var(--button-bg-color);
+    color: var(--button-color);
+    font-size: var(--button-font-size);
+    margin-bottom: var(--button-margin-bottom);
+}
+
+
+button:hover {
+    background-color: var(--button-hover-bg-color);
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+
+button:active {
+    cursor: var(--button-active-cursor);
+}
+
+
+/* DIV RESULT*/
+div.result {
+    text-align: var(--div-result-text-align);
+    margin: var(--div-result-margin-bottom);
+}
+
+
+section.bottomMain p {
+    margin-top: var(--p-margin-top);
+}

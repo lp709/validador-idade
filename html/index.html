@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Age Validator</title>
+</head>
+
+<body>
+    <main class="container">
+        <section class="validateArea">
+            <h2>Age Validator</h2>
+            <p>Please Type your age to keep</p>
+            <input type="number" id="anoNascimento" min="1900" max="2026" placeholder="Ex: 1995">
+            <button onclick="validator()">Validate</button>
+            <section class="resultArea">
+                <div class="result">Sorry you are minor</div>
+            </section>
+            <section class="bottomMain">
+                <p>We understand the importance of privacy. <br>Your data's safe</p>
+            </section>
+    </main>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
