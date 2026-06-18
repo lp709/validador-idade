@@ -14,7 +14,7 @@
     --main-border: 1px solid rgba(10, 123, 255, 0.10);
     --main-border-radius: 6px;
     --main-box-shadow: 0 0 8px rgba(0, 123, 255, 0.50);
-    --main-oflow: hidden;
+    --main-overflow: hidden;
 
 
     /* INPUT, HOVER & PLACEHOLDER*/
@@ -42,7 +42,10 @@
     --button-color: white;
     --button-font-size: 16px;
     --button-hover-bg-color: rgba(40, 40, 231, 0.432);
+    --button-hover-box-shadow:  0 0 8px rgba(0, 123, 255, 0.70);
+    --button-hover-cursor: pointer;
     --button-active-cursor: progress;
+
 
     /* DIV RESULT */
     --div-result-text-align: center;
@@ -51,6 +54,7 @@
 
     /* BOTTOM MAIN*/
     --p-margin-top: 70px; 
+    --p-color: rgba(0, 0, 0, 0.425);
 
 }
 
@@ -72,7 +76,7 @@ main.container {
     border-radius: var(--main-border-radius);
     padding: var(--main-padding);
     text-align: var(--main-text-align);
-    overflow: var(--main-oflow);
+    overflow: var(--main-overflow);
     box-shadow: var(--main-box-shadow);
 }
 
@@ -121,7 +125,8 @@ button {
 button:hover {
     background-color: var(--button-hover-bg-color);
     transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-    cursor: pointer;
+    box-shadow: var(--button-hover-box-shadow);
+    cursor: var(--button-hover-cursor);
 }
 
 
@@ -139,4 +144,5 @@ div.result {
 
 section.bottomMain p {
     margin-top: var(--p-margin-top);
+    color: var(--p-color);
 }
