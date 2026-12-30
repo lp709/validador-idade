@@ -1,7 +1,8 @@
 :root {
     /* BODY */
     --body-font-family: sans-serif;
-    --body-bgColor: linear-gradient(to right, azure, red);
+    /* --body-bgColor: linear-gradient(to right, azure, red); */
+    --body-bgColor: #161B22;
 
 
     /* MAIN */
@@ -143,6 +144,11 @@ div.result {
 
 
 section.bottomMain p {
-    margin-top: var(--p-margin-top);
+    /* margin-top: var(--p-margin-top); */
     color: var(--p-color);
+}
+
+h2,
+p {
+	color: #ffff;
 }
